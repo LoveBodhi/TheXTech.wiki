@@ -1,3 +1,3 @@
 对TheXTech百科的补充。
 
-Supplyment of TheXTech.
+Supplyment of TheXTech wiki.
